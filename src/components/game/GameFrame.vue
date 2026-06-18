@@ -11,7 +11,7 @@
 .game-frame {
   position: relative;
   isolation: isolate;
-  width: min(100vw, 430px);
+  width: min(100vw, 530px);
   height: 100svh;
   max-height: 100svh;
   display: flex;
